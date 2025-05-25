@@ -103,4 +103,5 @@
 4. [Principles of Autonomy and Decision Making](https://ocw.mit.edu/courses/16-410-principles-of-autonomy-and-decision-making-fall-2010/)
 5. [Robotic Manipulation](https://manipulation.mit.edu) - book
 6. [Air Transportation Systems Architecting](https://ocw.mit.edu/courses/16-886-air-transportation-systems-architecting-spring-2004/)
-7. 
+7. [Robotic Manipulation](https://manipulation.mit.edu/index.html)
+Perception, Planning, and Control
